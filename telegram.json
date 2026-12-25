@@ -110,6 +110,16 @@
     "date": "2026-07-03T12:58:25+00:00"
   },
   {
+    "name": "4h.stl",
+    "download_url": "https://t.me/DentalCADCAMLibrary/2863",
+    "source": "telegram",
+    "channel": "DentalCADCAMLibrary",
+    "channel_url": "https://t.me/DentalCADCAMLibrary",
+    "file_name": "4h.stl",
+    "message_id": 2863,
+    "date": "2026-12-25T11:44:31+00:00"
+  },
+  {
     "name": "ABDC saver_@DentalCADCAMLibrary.rar",
     "download_url": "https://t.me/DentalCADCAMLibrary/2744",
     "source": "telegram",
@@ -888,6 +898,16 @@
     "file_name": "BTI_All_Exoplan_Libraries.rar",
     "message_id": 117,
     "date": "2025-07-06T07:48:30+00:00"
+  },
+  {
+    "name": "Buccal Markers.stl",
+    "download_url": "https://t.me/DentalCADCAMLibrary/2858",
+    "source": "telegram",
+    "channel": "DentalCADCAMLibrary",
+    "channel_url": "https://t.me/DentalCADCAMLibrary",
+    "file_name": "Buccal Markers.stl",
+    "message_id": 2858,
+    "date": "2026-12-25T11:44:07+00:00"
   },
   {
     "name": "Calibrador Multifuncional - Glauber Rama.stl",
@@ -2908,6 +2928,16 @@
     "file_name": "stl_@DentalCADCAMLibrary.rar",
     "message_id": 2118,
     "date": "2026-04-20T10:02:36+00:00"
+  },
+  {
+    "name": "STR_Straumann.rar",
+    "download_url": "https://t.me/DentalCADCAMLibrary/2864",
+    "source": "telegram",
+    "channel": "DentalCADCAMLibrary",
+    "channel_url": "https://t.me/DentalCADCAMLibrary",
+    "file_name": "STR_Straumann.rar",
+    "message_id": 2864,
+    "date": "2026-12-25T11:44:44+00:00"
   },
   {
     "name": "Straumann Fixture RC Design.stl",
